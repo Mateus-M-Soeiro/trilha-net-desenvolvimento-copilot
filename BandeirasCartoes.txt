@@ -1,0 +1,81 @@
+-Visa
+
+Começa com: 4
+
+-Mastercard
+
+51 a 55
+
+2221 a 2720 (faixa mais recente)
+
+-American Express (Amex)
+
+34 ou 37
+
+-Diners Club
+
+300 a 305
+
+36
+
+38
+
+-Discover
+
+6011
+
+622126 a 622925
+
+644 a 649
+
+65
+
+-JCB
+
+3528 a 3589
+
+-Elo
+
+Diversos intervalos, os mais comuns:
+
+4011
+
+4312
+
+4389
+
+4514
+
+4576
+
+5067
+
+5090
+
+6277
+
+6362
+
+6363
+
+6504 a 6505
+
+-Hipercard
+
+3841
+
+6062
+
+-Aura
+
+50
+
+-Voyager
+
+8699
+
+-EnRoute
+
+2014
+
+2149
